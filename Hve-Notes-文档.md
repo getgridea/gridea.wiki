@@ -1,0 +1,1 @@
+* [Hve Notes 快速上手](https://github.com/hellohve/hve-notes/wiki/Hve-Notes-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B)
