@@ -1,1 +1,1 @@
-[Gridea 官方网站](https://gridea.dev)
+👉🏻 [Gridea 官方网站](https://gridea.dev) 👈🏻
